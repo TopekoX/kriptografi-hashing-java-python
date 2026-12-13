@@ -26,6 +26,7 @@ Materi belajar kriptografi dan hashing dengan contoh implementasi dalam bahasa J
 
 13. [Kriptografi Asimetris](kriptografi-asimetris/index.md)
 14. [Aritmetika Modular](aritmetika-modular/index.md)
+15. [Pertukaran Kunci Diffie-Hellman](diffie-hellman/index.md)
 
 ### Hashing
 

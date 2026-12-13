@@ -1,16 +1,43 @@
 # Apa itu Kriptografi?
 
-**Kriptografi** adalah ilmu dan praktik mengamankan komunikasi ketika ada pihak lain yang mungkin menyadap atau mengganggu. Kata ini berasal dari bahasa Yunani *kryptós* (tersembunyi) dan *gráphein* (menulis).
+## Definisi
 
-Bayangkan Alice ingin mengirim pesan kepada Bob. Pesan itu melewati jaringan yang bisa diintip oleh Eve, si penyadap. Alice ingin agar **hanya Bob** yang bisa membaca isinya.
+!!! abstract "Definisi sederhana"
+    **Kriptografi** adalah ilmu untuk **menjaga keamanan informasi** dengan teknik matematika, sehingga pesan hanya bisa dipahami oleh yang berhak, dan perubahan atau pemalsuannya bisa diketahui.
 
-```mermaid
-flowchart LR
-    A[Alice] -->|pesan| N((Jaringan)) -->|pesan| B[Bob]
-    N -.->|menyadap| E[Eve]
-```
+Secara **akademis**, kriptografi adalah cabang ilmu yang mempelajari **teknik matematika** untuk mewujudkan aspek-aspek keamanan informasi, yaitu kerahasiaan, integritas data, autentikasi, dan nirsangkal, dalam komunikasi yang mungkin dihadiri pihak lawan.
+
+Rumusan tersebut merangkum pandangan para ahli:
+
+| Sumber | Inti pengertian |
+|---|---|
+| Menezes, van Oorschot, dan Vanstone, *Handbook of Applied Cryptography* (1996) | Studi teknik matematika yang berkaitan dengan aspek keamanan informasi |
+| Bruce Schneier, *Applied Cryptography* (1996) | Ilmu sekaligus seni menjaga pesan tetap aman |
+| Ronald Rivest (1990) | Komunikasi di tengah kehadiran pihak lawan |
+
+Kata *kriptografi* berasal dari bahasa Yunani *kryptós* (tersembunyi) dan *gráphein* (menulis).
+
+## Gambaran sederhana
+
+Bayangkan Anda mengirim surat lewat banyak perantara. Surat dalam amplop biasa bisa dibuka dan dibaca siapa saja di jalan. Sekarang masukkan surat itu ke **kotak bergembok** yang kuncinya hanya dimiliki Anda dan penerima. Perantara tetap bisa memegang kotaknya, tetapi tidak bisa membaca isinya.
+
+Dalam dunia digital, gemboknya adalah **algoritma** dan anak kuncinya adalah **kunci kriptografi**.
+
+Misalkan Alice mengirim pesan kepada Bob lewat jaringan yang disadap Eve:
+
+![Perbandingan komunikasi tanpa dan dengan kriptografi](../assets/images/apa-itu-kriptografi.svg)
 
 Kita tidak selalu bisa mencegah Eve menyadap. Yang bisa kita lakukan adalah membuat hasil sadapannya **tidak berguna**.
+
+## Kriptografi, kriptanalisis, dan kriptologi
+
+| Istilah | Yang dipelajari | Peran |
+|---|---|---|
+| Kriptografi | Cara **melindungi** informasi | Pembuat sandi |
+| Kriptanalisis | Cara **membongkar** perlindungan tanpa kunci | Pemecah sandi |
+| Kriptologi | Gabungan keduanya | Induk keilmuan |
+
+Keduanya saling membutuhkan: sebuah algoritma baru dipercaya setelah lama diuji oleh para kriptanalis.
 
 ## Tujuan keamanan
 

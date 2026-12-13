@@ -228,6 +228,20 @@ nav:
           - Fermat dan Miller-Rabin: aritmetika-modular/java-prima-lanjutan.md
           - Faktorisasi: aritmetika-modular/java-faktorisasi.md
           - Logaritma Diskret: aritmetika-modular/java-logaritma.md
+  - Diffie-Hellman:
+      - diffie-hellman/index.md
+      - Teori:
+          - Gagasan Dasar: diffie-hellman/gagasan.md
+          - Algoritma: diffie-hellman/algoritma.md
+          - Contoh Perhitungan: diffie-hellman/contoh.md
+          - Prima dan Akar Primitif: diffie-hellman/parameter.md
+          - Kuis: diffie-hellman/kuis.md
+      - Implementasi Python:
+          - Pertukaran Kunci: diffie-hellman/python-dasar.md
+          - Ukuran Nyata: diffie-hellman/python-2048.md
+      - Implementasi Java:
+          - Pertukaran Kunci: diffie-hellman/java-dasar.md
+          - Pustaka Standar: diffie-hellman/java-standar.md
 
 # --- Plugins ----------------------------------------------------------------
 plugins:
