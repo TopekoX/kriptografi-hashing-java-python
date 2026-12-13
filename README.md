@@ -2,7 +2,7 @@
 
 Materi belajar kriptografi dan hashing dengan contoh implementasi dalam bahasa Java dan Python. Situs dibangun dengan [MkDocs](https://www.mkdocs.org/) dan [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/).
 
-**Situs:** https://topekox.github.io/kriptografi-hashing-java-python/
+**Situs:** https://topekox.my.id/kriptografi-hashing-java-python/
 
 > **Status:** dalam penyusunan. Bab yang tersedia: Dasar-Dasar Kriptografi dan Caesar Cipher.
 

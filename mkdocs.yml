@@ -1,7 +1,7 @@
 # --- Site identity ---------------------------------------------------------
 site_name: Kriptografi dan Hashing di Java dan Python
 site_description: Materi belajar kriptografi dan hashing dengan implementasi Java dan Python.
-site_url: https://topekox.github.io/kriptografi-hashing-java-python/
+site_url: https://topekox.my.id/kriptografi-hashing-java-python/
 repo_url: https://github.com/TopekoX/kriptografi-hashing-java-python
 repo_name: TopekoX/kriptografi-hashing-java-python
 edit_uri: edit/main/docs/
