@@ -3,7 +3,7 @@
 ## Definisi
 
 !!! abstract "Definisi sederhana"
-    **Kriptografi** adalah ilmu untuk **menjaga keamanan informasi** dengan teknik matematika, sehingga pesan hanya bisa dipahami oleh yang berhak, dan perubahan atau pemalsuannya bisa diketahui.
+    **Kriptografi** adalah ilmu untuk **menjaga keamanan informasi** dengan teknik matematika, sehingga pesan hanya bisa dibaca oleh yang berhak, dan penerima dapat mengetahui jika pesan itu telah diubah atau dipalsukan.
 
 Secara **akademis**, kriptografi adalah cabang ilmu yang mempelajari **teknik matematika** untuk mewujudkan aspek-aspek keamanan informasi, yaitu kerahasiaan, integritas data, autentikasi, dan nirsangkal, dalam komunikasi yang mungkin dihadiri pihak lawan.
 

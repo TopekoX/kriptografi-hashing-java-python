@@ -4,7 +4,7 @@ Materi belajar kriptografi dan hashing dengan contoh implementasi dalam bahasa J
 
 **Situs:** https://topekox.my.id/kriptografi-hashing-java-python/
 
-> **Status:** dalam penyusunan. Bab yang tersedia: Dasar-Dasar Kriptografi, Caesar Cipher, Memecahkan Caesar Cipher, Deteksi Bahasa, Vigenère Cipher, Memecahkan Vigenère Cipher, One-Time Pad, Memecahkan One-Time Pad, DES, Memecahkan DES, AES, Memecahkan AES, Kriptografi Asimetris, Aritmetika Modular, dan Diffie-Hellman.
+> **Status:** dalam penyusunan. Bab yang tersedia: Dasar-Dasar Kriptografi, Caesar Cipher, Memecahkan Caesar Cipher, Deteksi Bahasa, Vigenère Cipher, Memecahkan Vigenère Cipher, One-Time Pad, Memecahkan One-Time Pad, DES, Memecahkan DES, AES, Memecahkan AES, Kriptografi Asimetris, Aritmetika Modular, Diffie-Hellman, Memecahkan Diffie-Hellman, RSA, Memecahkan RSA, Kriptografi Kurva Eliptik, Memecahkan Kurva Eliptik, Hashing, dan Penerapan Kriptografi.
 
 ## Instalasi
 
@@ -39,7 +39,7 @@ mkdocs build --strict   # hasil di site/; gagal jika ada tautan rusak atau perin
 mkdocs.yml        identitas situs, tema, navigasi, ekstensi
 requirements.txt
 docs/             halaman yang dipublikasikan
-  index.md        beranda
+  index.md        beranda1
   stylesheets/    penyesuaian tampilan
   javascripts/    konfigurasi MathJax dan Mermaid
   assets/vendor/  library Mermaid (disertakan di repo)

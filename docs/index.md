@@ -27,11 +27,16 @@ Materi belajar kriptografi dan hashing dengan contoh implementasi dalam bahasa J
 13. [Kriptografi Asimetris](kriptografi-asimetris/index.md)
 14. [Aritmetika Modular](aritmetika-modular/index.md)
 15. [Pertukaran Kunci Diffie-Hellman](diffie-hellman/index.md)
+16. [Memecahkan Diffie-Hellman](memecahkan-diffie-hellman/index.md)
+17. [RSA](rsa/index.md)
+18. [Memecahkan RSA](memecahkan-rsa/index.md)
+19. [Kriptografi Kurva Eliptik](kurva-eliptik/index.md)
+20. [Memecahkan Kurva Eliptik](memecahkan-kurva-eliptik/index.md)
 
 ### Hashing
 
-*Segera hadir.*
+21. [Hashing](hashing/index.md)
 
 ### Penerapan Kriptografi
 
-*Segera hadir.*
+22. [Penerapan Kriptografi](penerapan/index.md)

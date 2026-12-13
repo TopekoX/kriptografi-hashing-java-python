@@ -48,6 +48,7 @@ theme:
 # --- Navigation -------------------------------------------------------------
 nav:
   - Beranda: index.md
+  - Prasyarat: prasyarat.md
   - Dasar-Dasar Kriptografi:
       - dasar-kriptografi/index.md
       - Apa itu Kriptografi?: dasar-kriptografi/apa-itu-kriptografi.md
@@ -242,6 +243,106 @@ nav:
       - Implementasi Java:
           - Pertukaran Kunci: diffie-hellman/java-dasar.md
           - Pustaka Standar: diffie-hellman/java-standar.md
+  - Memecahkan Diffie-Hellman:
+      - memecahkan-diffie-hellman/index.md
+      - Teori:
+          - Logaritma Diskret: memecahkan-diffie-hellman/logaritma.md
+          - Man in the Middle: memecahkan-diffie-hellman/mitm.md
+          - Autentikasi: memecahkan-diffie-hellman/autentikasi.md
+          - Kuis: memecahkan-diffie-hellman/kuis.md
+      - Implementasi Python: memecahkan-diffie-hellman/implementasi-python.md
+      - Implementasi Java: memecahkan-diffie-hellman/implementasi-java.md
+  - RSA:
+      - rsa/index.md
+      - Teori:
+          - Fungsi Phi Euler: rsa/phi.md
+          - Algoritma RSA: rsa/algoritma.md
+          - Contoh Perhitungan: rsa/contoh.md
+          - Algoritma Euclidean: rsa/euclidean.md
+          - Invers Modular: rsa/invers.md
+          - Euclidean Diperluas: rsa/diperluas.md
+          - Enkripsi Hibrida dan OAEP: rsa/hibrida.md
+          - Kuis: rsa/kuis.md
+      - Implementasi Python:
+          - Aritmetika: rsa/python-aritmetika.md
+          - RSA: rsa/python-rsa.md
+          - Enkripsi Hibrida: rsa/python-hibrida.md
+      - Implementasi Java:
+          - Aritmetika: rsa/java-aritmetika.md
+          - RSA: rsa/java-rsa.md
+          - Enkripsi Hibrida: rsa/java-hibrida.md
+  - Memecahkan RSA:
+      - memecahkan-rsa/index.md
+      - Teori:
+          - Serangan Faktorisasi: memecahkan-rsa/faktorisasi.md
+          - Prima Berdekatan: memecahkan-rsa/fermat.md
+          - Kesalahan Penerapan: memecahkan-rsa/kesalahan.md
+          - Seberapa Aman RSA?: memecahkan-rsa/keamanan.md
+          - Kuis: memecahkan-rsa/kuis.md
+      - Implementasi Python: memecahkan-rsa/implementasi-python.md
+      - Implementasi Java: memecahkan-rsa/implementasi-java.md
+  - Kurva Eliptik:
+      - kurva-eliptik/index.md
+      - Teori:
+          - Mengapa ECC?: kurva-eliptik/mengapa.md
+          - Kurva Eliptik: kurva-eliptik/kurva.md
+          - Penjumlahan Titik: kurva-eliptik/penjumlahan.md
+          - Double-and-Add: kurva-eliptik/double-add.md
+          - Logaritma Diskret pada Kurva: kurva-eliptik/logaritma.md
+          - ECDH: kurva-eliptik/ecdh.md
+          - ECDSA: kurva-eliptik/ecdsa.md
+          - Kuis: kurva-eliptik/kuis.md
+      - Implementasi Python:
+          - Operasi Titik: kurva-eliptik/python-titik.md
+          - ECDH: kurva-eliptik/python-ecdh.md
+          - ECDSA: kurva-eliptik/python-ecdsa.md
+      - Implementasi Java:
+          - Operasi Titik: kurva-eliptik/java-titik.md
+          - ECDH: kurva-eliptik/java-ecdh.md
+          - ECDSA: kurva-eliptik/java-ecdsa.md
+  - Memecahkan Kurva Eliptik:
+      - memecahkan-kurva-eliptik/index.md
+      - Teori:
+          - Logaritma Diskret: memecahkan-kurva-eliptik/logaritma.md
+          - Nilai k yang Terulang: memecahkan-kurva-eliptik/k-terulang.md
+          - Nilai k yang Bisa Ditebak: memecahkan-kurva-eliptik/k-lemah.md
+          - Praktik Aman: memecahkan-kurva-eliptik/praktik.md
+          - Kuis: memecahkan-kurva-eliptik/kuis.md
+      - Implementasi Python: memecahkan-kurva-eliptik/implementasi-python.md
+      - Implementasi Java: memecahkan-kurva-eliptik/implementasi-java.md
+  - Hashing:
+      - hashing/index.md
+      - Teori:
+          - "Apa itu Hashing?": hashing/apa-itu-hashing.md
+          - "Sifat Fungsi Hash": hashing/sifat.md
+          - "Paradoks Ulang Tahun": hashing/ulang-tahun.md
+          - "MD5, SHA-1, SHA-2, SHA-3": hashing/algoritma.md
+          - "Kuis": hashing/kuis.md
+      - Implementasi Python:
+          - Menghitung Hash: hashing/python-hash.md
+          - Mencari Tabrakan: hashing/python-tabrakan.md
+      - Implementasi Java:
+          - Menghitung Hash: hashing/java-hash.md
+          - Mencari Tabrakan: hashing/java-tabrakan.md
+  - Penerapan Kriptografi:
+      - penerapan/index.md
+      - Teori:
+          - Menyimpan Kata Sandi: penerapan/kata-sandi.md
+          - Keutuhan Berkas: penerapan/berkas.md
+          - Blockchain: penerapan/blockchain.md
+          - HTTPS dan TLS: penerapan/tls.md
+          - Keamanan Wi-Fi: penerapan/wifi.md
+          - Kuis: penerapan/kuis.md
+      - Implementasi Python:
+          - Kata Sandi dan Berkas: penerapan/python-sandi.md
+          - Blockchain Mini: penerapan/python-blockchain.md
+          - Jabat Tangan Mini: penerapan/python-tls.md
+          - RC4 dan WEP: penerapan/python-wep.md
+      - Implementasi Java:
+          - Kata Sandi dan Berkas: penerapan/java-sandi.md
+          - Blockchain Mini: penerapan/java-blockchain.md
+          - Jabat Tangan Mini: penerapan/java-tls.md
+          - RC4 dan WEP: penerapan/java-wep.md
 
 # --- Plugins ----------------------------------------------------------------
 plugins:
