@@ -1,5 +1,8 @@
 # ECDH: Pertukaran Kunci
 
+!!! tip "Bahasa sederhananya"
+    ECDH sama dengan [Diffie-Hellman](../diffie-hellman/index.md), hanya "memangkatkan" diganti dengan "menjumlahkan titik berulang".
+
 **ECDH** adalah [Diffie-Hellman](../diffie-hellman/index.md) di atas kurva eliptik.
 
 ```mermaid
@@ -29,5 +32,19 @@ Pada kurva mod 17, dengan $a = 3$ dan $b = 9$:
 
 - **Periksa** bahwa titik yang diterima benar-benar ada di kurva. Titik palsu bisa membocorkan kunci privat.
 - ECDH tidak membuktikan identitas, sehingga tetap rentan terhadap [man in the middle](../memecahkan-diffie-hellman/mitm.md) tanpa tanda tangan.
+
+## Penjelasan
+
+**Padanannya:**
+
+| Diffie-Hellman | ECDH |
+|---|---|
+| $g$ | titik $G$ |
+| $g^a \bmod p$ | $aG$ |
+| $g^{ab}$ | $abG$ |
+
+**Mengapa hasilnya sama?** Menjumlahkan $bG$ sebanyak $a$ kali sama dengan menjumlahkan $G$ sebanyak $a \times b$ kali, urutannya tidak berpengaruh.
+
+Titik bersama tidak langsung dipakai sebagai kunci: ia di-hash dulu agar menjadi deretan byte yang merata.
 
 Berikutnya: [ECDSA](ecdsa.md).

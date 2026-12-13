@@ -1,5 +1,8 @@
 # Mode Operasi dan Padding
 
+!!! tip "Bahasa sederhananya"
+    DES hanya muat 8 byte. Halaman ini menjawab dua hal praktis: bagaimana jika pesannya **panjang**, dan bagaimana jika **tidak pas** kelipatan 8.
+
 DES hanya mengolah **satu blok 8 byte**. Untuk pesan panjang dibutuhkan *mode operasi*.
 
 ## ECB (Electronic Codebook)
@@ -36,5 +39,18 @@ Jika panjang pesan bukan kelipatan 8, tambahkan $n$ byte yang masing-masing **be
 | 8 (pesan sudah pas) | `08 08 08 08 08 08 08 08` |
 
 Padding **selalu** ditambahkan, supaya penerima pasti tahu berapa byte yang harus dibuang.
+
+## Penjelasan
+
+**Padding, contoh.** Pesan `HALO` panjangnya 4 byte, kurang 4. Maka ditambahkan empat byte bernilai 4:
+
+```text
+48 41 4C 4F 04 04 04 04
+ H  A  L  O  └─ tambahan ─┘
+```
+
+Penerima melihat byte terakhir bernilai 4, lalu membuang 4 byte.
+
+**ECB dan CBC, analoginya:** ECB seperti menyalin tiap kalimat dengan kamus yang sama, sehingga kalimat kembar tetap terlihat kembar. CBC mencampurkan hasil kalimat sebelumnya ke kalimat berikutnya, sehingga kalimat kembar pun hasilnya berbeda. Penjelasan lebih lengkap ada di [Mode Operasi](../mode-operasi/index.md).
 
 Berikutnya: [Kuis](kuis.md).

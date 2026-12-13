@@ -1,5 +1,8 @@
 # Permutasi dan Subkunci
 
+!!! tip "Bahasa sederhananya"
+    DES punya satu kunci, tetapi 16 ronde. Halaman ini menjelaskan cara membuat **16 potongan kunci berbeda** dari satu kunci itu.
+
 ## Membaca tabel permutasi
 
 DES memakai tabel tetap. Angka di posisi ke-$n$ menyatakan **bit masukan mana** yang menjadi bit keluaran ke-$n$. Awal tabel permutasi awal (IP):
@@ -39,5 +42,18 @@ Banyak geseran tiap ronde:
 | Lainnya | 2 bit |
 
 Geseran menumpuk dari ronde ke ronde. Totalnya 28, sehingga $C$ dan $D$ kembali ke posisi awal setelah ronde ke-16.
+
+## Penjelasan
+
+**Apa itu permutasi?** Sekadar memindahkan urutan. Jika masukan `ABCD` dan tabelnya `3 1 4 2`, hasilnya `CADB`: posisi pertama mengambil huruf ke-3, posisi kedua huruf ke-1, dan seterusnya. Tabel DES bekerja sama persis, hanya lebih panjang.
+
+**Membaca diagram subkunci:**
+
+1. Kunci 64 bit dibuang 8 bit pemeriksanya, tersisa 56.
+2. Dibelah dua, masing-masing 28 bit.
+3. Tiap ronde, kedua belahan diputar satu atau dua langkah.
+4. Dari hasil putaran dipilih 48 bit sebagai subkunci ronde itu.
+
+Karena diputar terlebih dahulu, pilihan 48 bit tiap ronde jatuh pada bit yang berbeda.
 
 Berikutnya: [Fungsi Ronde dan S-box](fungsi-ronde.md).

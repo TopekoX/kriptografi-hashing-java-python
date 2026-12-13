@@ -1,5 +1,8 @@
 # Sifat Fungsi Hash
 
+!!! tip "Bahasa sederhananya"
+    Sebuah hash baru layak dipakai untuk keamanan jika memenuhi beberapa syarat. Halaman ini menjelaskannya satu per satu.
+
 | Sifat | Arti |
 |---|---|
 | **Deterministik** | Masukan yang sama selalu menghasilkan digest yang sama |
@@ -22,5 +25,19 @@ Kemungkinan masukan tidak terbatas, sedangkan keluaran hanya $2^d$. Jadi tabraka
 | Tabrakan | Tidak ada | $2^{d/2}$ |
 
 Mencari tabrakan jauh lebih mudah karena penyerang bebas memilih **kedua** pesan. Penjelasannya ada di halaman berikutnya.
+
+## Penjelasan
+
+**Tiga "tahan" dalam cerita:**
+
+| Sifat | Pertanyaan penyerang | Contoh |
+|---|---|---|
+| Preimage | "Saya punya sidik jarinya, siapa orangnya?" | Mencari sandi dari hash bocor |
+| Preimage kedua | "Cari dokumen lain yang sidik jarinya sama dengan kontrak ini" | Menukar kontrak |
+| Tabrakan | "Buat dua dokumen apa saja yang sidik jarinya sama" | Menyiapkan jebakan |
+
+Yang terakhir paling mudah, karena penyerang bebas menentukan kedua dokumen.
+
+**$2^d$** adalah jumlah kemungkinan sidik jari. Untuk SHA-256, $d = 256$.
 
 Berikutnya: [Paradoks Ulang Tahun](ulang-tahun.md).

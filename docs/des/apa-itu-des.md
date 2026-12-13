@@ -1,5 +1,8 @@
 # Apa itu DES?
 
+!!! tip "Bahasa sederhananya"
+    **DES** adalah mesin pengacak yang menerima 8 byte data dan sebuah kunci, lalu mengeluarkan 8 byte yang tampak acak. Dengan kunci yang sama, hasil itu bisa dikembalikan.
+
 Cipher klasik terutama dipakai untuk keperluan militer. Pada 1970-an dunia bisnis, seperti bank dan mesin ATM, juga membutuhkan enkripsi standar. DES menjawab kebutuhan itu.
 
 ## Cipher blok
@@ -23,5 +26,20 @@ Delapan bit kunci yang tidak dipakai (bit ke-8, 16, 24, dan seterusnya) semula d
 Keduanya diulang 16 kali, sehingga pola teks asli teraduk. [Analisis frekuensi](../memecahkan-caesar/analisis-frekuensi.md) huruf tidak lagi berlaku.
 
 Operasinya sendiri sederhana: menyusun ulang bit, mencari di tabel, dan [XOR](../one-time-pad/xor.md).
+
+## Penjelasan
+
+**Istilah yang perlu dipahami dulu:**
+
+| Istilah | Penjelasan sederhana |
+|---|---|
+| Bit | Angka 0 atau 1. Delapan bit = 1 byte = 1 huruf |
+| Blok | Potongan data sekali olah, di sini 8 huruf |
+| Ronde | Satu putaran pengacakan. DES mengulanginya 16 kali |
+| Subkunci | "Kunci kecil" untuk satu ronde, dibuat dari kunci utama |
+
+**Analogi:** mengocok kartu. Sekali kocok, susunannya masih bisa ditebak. Setelah 16 kali kocok dengan cara yang ditentukan kunci, susunannya tampak sama sekali acak. Bedanya dengan kartu sungguhan: pemilik kunci bisa memutar balik setiap kocokan.
+
+Jika pesan hanya `HALO` (4 byte), sisanya diisi tambahan (*padding*) agar genap 8 byte.
 
 Berikutnya: [Struktur Feistel](feistel.md).

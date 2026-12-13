@@ -1,5 +1,8 @@
 # Kelemahan dalam Praktik
 
+!!! tip "Bahasa sederhananya"
+    Gemboknya sempurna, tetapi orang bisa salah memakainya. Halaman ini tentang tiga kesalahan itu.
+
 OTP sempurna secara teori. Yang bisa jebol adalah **pemakaiannya**.
 
 ## 1. Kunci tidak benar-benar acak
@@ -28,5 +31,18 @@ Penyerang lalu menebak sebuah kata pada satu pesan, menghitung potongan pesan la
 | Sepanjang pesan | Menjadi Vigenère |
 | Sekali pakai | Isi kedua pesan bisa diurai |
 | Dirahasiakan | Pesan langsung terbaca |
+
+## Penjelasan
+
+**Kunci dipakai ulang**, contoh kecil dengan angka:
+
+| | Pesan | Kunci | Ciphertext |
+|---|---:|---:|---:|
+| Pesan 1 | 10 | 7 | 17 |
+| Pesan 2 | 14 | 7 | 21 |
+
+Selisih ciphertext $21 - 17 = 4$, sama dengan selisih pesan $14 - 10 = 4$. Kunci 7 **hilang dari hitungan**. Penyerang yang menebak pesan 1 langsung mendapat pesan 2.
+
+Karena itulah namanya *one-time*: sekali pakai, lalu dimusnahkan.
 
 Berikutnya: [Kuis](kuis.md).

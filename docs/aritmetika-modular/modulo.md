@@ -1,5 +1,8 @@
 # Modulo dan Kongruensi
 
+!!! tip "Bahasa sederhananya"
+    **Modulo** adalah sisa pembagian. Hitungan modular berputar seperti jarum jam.
+
 ## Sisa bagi
 
 $a \bmod m$ adalah **sisa** ketika $a$ dibagi $m$. Bilangan $m$ disebut **modulus**.
@@ -34,5 +37,19 @@ Karena itu angka tidak perlu membengkak, sekalipun pangkatnya sangat besar.
 
 !!! note
     Di Java, `-7 % 3` menghasilkan `-1`, sedangkan di Python `-7 % 3` menghasilkan `2`. Di Java pakai `Math.floorMod(-7, 3)` untuk mendapat `2`.
+
+## Penjelasan
+
+**Contoh sehari-hari:** sekarang pukul 10, lima jam lagi pukul berapa? $10 + 5 = 15$, tetapi jam hanya sampai 12, sehingga $15 \bmod 12 = 3$.
+
+**Mengapa penting di kriptografi?** Angkanya selalu berada dalam batas tertentu, berapa pun besar hitungannya. Selain itu, dari sisanya saja kita tidak bisa tahu angka asalnya: angka 3, 15, 27, dan 39 sama-sama bersisa 3.
+
+**Contoh sifat ambil sisa di tengah:**
+
+$$
+(17 \times 23) \bmod 10 = (7 \times 3) \bmod 10 = 21 \bmod 10 = 1
+$$
+
+Hitungannya jauh lebih ringan daripada mengalikan dulu.
 
 Berikutnya: [Bilangan Prima](prima.md).

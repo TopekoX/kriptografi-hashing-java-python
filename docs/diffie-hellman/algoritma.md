@@ -1,5 +1,8 @@
 # Algoritma
 
+!!! tip "Bahasa sederhananya"
+    Versi angka dari campuran warna: "mencampur" berarti memangkatkan lalu mengambil sisa bagi.
+
 **Parameter umum** (boleh diketahui siapa saja): prima besar $p$ dan pembangkit $g$.
 
 ```mermaid
@@ -34,5 +37,18 @@ Untuk mendapat $K$, cara yang diketahui adalah mencari $a$ atau $b$ dari $A$ ata
 
 !!! tip "Istilah"
     $a$ dan $b$ adalah **kunci privat**, $A$ dan $B$ **kunci publik**, $K$ **rahasia bersama**.
+
+## Penjelasan
+
+**Membaca diagram** dari atas ke bawah:
+
+1. Semua orang tahu $p$ dan $g$.
+2. Alice dan Bob masing-masing memilih angka rahasia.
+3. Masing-masing mengirim $g$ pangkat rahasianya.
+4. Masing-masing memangkatkan kiriman lawan dengan rahasia sendiri.
+
+**Mengapa hasilnya sama?** Urutan pangkat tidak berpengaruh: $(g^b)^a$ dan $(g^a)^b$ sama-sama $g$ pangkat $a \times b$.
+
+Hati-hati dengan huruf besar dan kecil: $a$ rahasia Alice, sedangkan $A$ adalah yang ia kirim.
 
 Berikutnya: [Contoh Perhitungan](contoh.md).

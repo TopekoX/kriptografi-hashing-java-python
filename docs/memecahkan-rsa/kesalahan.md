@@ -1,5 +1,8 @@
 # Kesalahan Penerapan
 
+!!! tip "Bahasa sederhananya"
+    RSA biasanya tidak runtuh karena matematikanya, melainkan karena **dipakai sembarangan**.
+
 Kebanyakan keberhasilan menyerang RSA tidak memerlukan faktorisasi yang hebat, melainkan memanfaatkan cara pakai yang keliru.
 
 ## Prima yang dipakai bersama
@@ -31,5 +34,13 @@ Penyerang cukup menghitung akar pangkat tiga biasa.
 | Prima dipakai bersama | Sumber acak yang baik (`secrets`, `SecureRandom`) |
 | Tanpa padding | Selalu pakai [OAEP](../rsa/hibrida.md) |
 | Membuat RSA sendiri | Pakai pustaka yang teruji |
+
+## Penjelasan
+
+**Prima bersama, contoh angka:** kunci pertama $n_1 = 47 \times 59 = 2773$, kunci kedua $n_2 = 47 \times 61 = 2867$. Penyerang menghitung FPB(2773, 2867) = 47 dalam beberapa langkah, lalu kedua kunci terbongkar.
+
+**Pangkat kecil, contoh:** $e = 3$, pesan $m = 5$, dan $n$ sangat besar. Maka $c = 125$ tanpa pernah terkena modulo. Penyerang cukup menghitung akar pangkat tiga dari 125.
+
+**Padding** (OAEP) menambahkan data acak sebelum dikunci, sehingga pesan pendek menjadi panjang dan pesan yang sama menghasilkan ciphertext berbeda.
 
 Berikutnya: [Seberapa Aman RSA?](keamanan.md).

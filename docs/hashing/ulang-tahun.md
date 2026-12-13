@@ -1,5 +1,8 @@
 # Paradoks Ulang Tahun
 
+!!! tip "Bahasa sederhananya"
+    "Paradoks" karena jawabannya terasa terlalu kecil: cukup 23 orang untuk peluang lebih dari setengah ada yang berulang tahun sama.
+
 Berapa orang yang diperlukan agar peluang ada dua orang berulang tahun sama melebihi 50%? Jawabannya hanya **23**.
 
 ## Menghitungnya
@@ -32,5 +35,13 @@ $$
 $$
 
 Ini disebut **serangan ulang tahun**. Akibatnya, hash 128 bit hanya memberi keamanan tabrakan paling banyak 64 bit, dan SHA-256 memberi 128 bit.
+
+## Penjelasan
+
+**Mengapa bisa sekecil itu?** Yang dihitung adalah **pasangan**. Dengan 4 orang ada 6 pasangan, dengan 23 orang ada 253 pasangan. Jumlah pasangan tumbuh jauh lebih cepat daripada jumlah orang.
+
+**Coba hitung 3 orang:** peluang semua berbeda $= \frac{365}{365} \times \frac{364}{365} \times \frac{363}{365} = 99{,}2\%$, sehingga peluang ada yang sama 0,8%.
+
+**Hubungannya dengan hash:** "tanggal lahir" adalah hasil hash, "orang" adalah pesan. Tabrakan muncul jauh lebih cepat daripada dugaan, sehingga panjang hash harus dua kali lipat dari kekuatan yang diinginkan.
 
 Berikutnya: [MD5, SHA-1, SHA-2, SHA-3](algoritma.md).

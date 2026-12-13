@@ -1,5 +1,8 @@
 # Brute Force terhadap AES
 
+!!! tip "Bahasa sederhananya"
+    Mencoba semua kunci AES secara praktis **mustahil**. Halaman ini memberi gambaran seberapa mustahilnya.
+
 ## Ruang kunci
 
 | Cipher | Jumlah kunci | Status |
@@ -31,5 +34,15 @@ Komputer kuantum besar, jika kelak ada, secara teori mempercepat pencarian kunci
 
 !!! note
     AES **bukan** *perfect secrecy* seperti [OTP](../memecahkan-otp/shannon.md): kuncinya lebih pendek daripada pesannya. Keamanannya bersifat *komputasional*, yaitu aman karena pekerjaannya terlalu besar.
+
+## Penjelasan
+
+**Mengapa tambahan 1 bit menggandakan pekerjaan?** Kunci 2 bit punya 4 kemungkinan, 3 bit punya 8, 4 bit punya 16. Tiap bit tambahan menambah dua pilihan untuk setiap kunci yang sudah ada.
+
+Akibatnya pertumbuhannya sangat cepat: AES-128 bukan "dua kali lebih kuat" dari kunci 64 bit, melainkan $2^{64}$ kali lebih kuat.
+
+**Membaca tabel:** satu angka $10^{13}$ tahun berarti sepuluh triliun tahun, ratusan kali umur alam semesta, itu pun dengan mesin khayalan yang jauh melampaui yang ada.
+
+Jadi jika data AES bocor, hampir pasti penyebabnya **bukan** brute force terhadap kunci.
 
 Berikutnya: [Confusion dan Diffusion](confusion-diffusion.md).

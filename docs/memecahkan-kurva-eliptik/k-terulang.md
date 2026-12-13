@@ -1,5 +1,8 @@
 # Nilai k yang Terulang
 
+!!! tip "Bahasa sederhananya"
+    Tiap tanda tangan ECDSA butuh angka acak baru bernama $k$. Jika dipakai dua kali, **kunci privat bisa dihitung**.
+
 Ingat rumus [ECDSA](../kurva-eliptik/ecdsa.md):
 
 $$
@@ -28,5 +31,20 @@ Seluruhnya hanya hitungan biasa. Tidak ada logaritma diskret yang perlu dipecahk
 
 !!! example "Kejadian nyata"
     Pada 2010 terungkap bahwa PlayStation 3 memakai nilai $k$ yang sama untuk semua tanda tangan, sehingga kunci privat penandatangannya bisa dihitung.
+
+## Penjelasan
+
+**Analogi persamaan sekolah:** satu persamaan dengan dua hal yang tidak diketahui ($k$ dan $d$) tidak bisa diselesaikan. Dua persamaan dengan dua hal yang sama bisa. Mengulang $k$ memberi penyerang persamaan kedua itu.
+
+**Arti lambang:**
+
+| Lambang | Isi | Diketahui penyerang? |
+|---|---|---|
+| $r, s$ | Tanda tangan | Ya |
+| $z$ | Hash pesan | Ya |
+| $k$ | Angka sekali pakai | Seharusnya tidak |
+| $d$ | Kunci privat | Seharusnya tidak |
+
+Tanda paling jelas adalah dua tanda tangan dengan nilai $r$ yang sama.
 
 Berikutnya: [Nilai k yang Bisa Ditebak](k-lemah.md).

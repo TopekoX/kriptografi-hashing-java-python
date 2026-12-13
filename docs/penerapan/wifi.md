@@ -1,5 +1,8 @@
 # Keamanan Wi-Fi
 
+!!! tip "Bahasa sederhananya"
+    Wi-Fi memancar ke segala arah, sehingga perlindungannya bergantung pada enkripsi. Halaman ini menelusuri perkembangannya.
+
 Sinyal Wi-Fi bisa ditangkap siapa pun di sekitarnya, jadi isinya harus dienkripsi.
 
 | Standar | Tahun | Enkripsi | Status |
@@ -24,5 +27,13 @@ c_1 \oplus c_2 = p_1 \oplus p_2
 $$
 
 Kelemahan RC4 sendiri pada kunci yang berawalan IV membuat kunci WEP bisa dipulihkan.
+
+## Penjelasan
+
+**Membaca tabel:** dari atas ke bawah adalah dari lama ke baru. Di pengaturan router, pilih **WPA3**, atau WPA2 bila perangkat lama belum mendukung. Jangan memilih WEP.
+
+**Mengapa WEP gagal, sederhananya:** kunci yang sama dipakai dengan nomor acak yang terlalu pendek, sehingga nomor itu cepat terulang dan dua paket tertutup "cat" yang sama.
+
+Kata sandi Wi-Fi yang panjang tetap penting, bahkan pada WPA2.
 
 Berikutnya: [Kuis](kuis.md).

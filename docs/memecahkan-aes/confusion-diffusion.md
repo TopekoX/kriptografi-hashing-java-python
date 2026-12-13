@@ -1,5 +1,8 @@
 # Confusion dan Diffusion
 
+!!! tip "Bahasa sederhananya"
+    Cipher yang baik harus **membingungkan** (confusion) dan **menyebarkan** (diffusion). Dua kata itu adalah syarat mutu.
+
 Claude Shannon merumuskan dua sifat yang harus dimiliki cipher yang kuat.
 
 ## Confusion
@@ -33,5 +36,16 @@ Jika tiap bit keluaran berubah dengan peluang 50%, penyerang tidak bisa membedak
 | AES | Seluruh blok 16 byte teraduk |
 
 Itulah sebabnya [analisis frekuensi](../memecahkan-caesar/analisis-frekuensi.md) tidak berguna terhadap AES.
+
+## Penjelasan
+
+**Analogi membuat jus:**
+
+- **Confusion:** dari rasa jus, Anda sulit menebak takaran resepnya (kunci).
+- **Diffusion:** setetes sirup menyebar ke seluruh gelas, tidak menggumpal di satu tempat.
+
+**Efek longsor**, gambaran nyata: enkripsi `SALDO 100` dan `SALDO 101` dengan kunci yang sama. Pada Vigenère, hasilnya hanya beda satu huruf, sehingga penyerang tahu di mana perubahannya. Pada AES, kedua hasil tampak tidak berhubungan sama sekali.
+
+Ini berlaku **per blok** 16 byte. Penyebaran ke blok lain adalah tugas [mode operasi](../mode-operasi/index.md).
 
 Berikutnya: [Di Mana Kelemahannya?](kelemahan.md).

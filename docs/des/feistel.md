@@ -1,5 +1,8 @@
 # Struktur Feistel
 
+!!! tip "Bahasa sederhananya"
+    Feistel adalah cara mengacak yang cerdik: **setengah** data dipakai untuk mengacak setengah lainnya, lalu keduanya bertukar tempat. Karena itu ia selalu bisa dibalik.
+
 Blok 64 bit dibelah menjadi paruh kiri $L$ dan paruh kanan $R$, masing-masing 32 bit. Setiap ronde menghitung:
 
 $$
@@ -31,5 +34,18 @@ flowchart TD
 ```
 
 Keuntungan struktur ini: fungsi $f$ **tidak perlu bisa dibalik**, dan dekripsi memakai rangkaian yang sama.
+
+## Penjelasan
+
+**Contoh dengan angka kecil.** Kiri = 5, kanan = 9. Misalkan fungsi $f$ menghasilkan 12 dari angka 9 dan subkunci.
+
+| | Kiri | Kanan |
+|---|---:|---:|
+| Sebelum ronde | 5 (`0101`) | 9 (`1001`) |
+| Sesudah ronde | 9 (`1001`) | $5 \oplus 12 = 9$ (`1001`) |
+
+Kiri yang baru hanyalah kanan yang lama, disalin apa adanya. Itulah rahasianya: saat membalik, penerima sudah **memegang** bahan untuk menghitung $f$ lagi, lalu meng-XOR sekali lagi untuk mendapatkan 5.
+
+Diagram pertama menunjukkan perjalanan satu blok; diagram kedua memperbesar satu dari 16 ronde.
 
 Berikutnya: [Permutasi dan Subkunci](subkunci.md).

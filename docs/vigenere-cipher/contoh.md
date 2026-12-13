@@ -1,5 +1,8 @@
 # Contoh Perhitungan
 
+!!! tip "Bahasa sederhananya"
+    Kita kerjakan Vigenère dengan tangan: tulis kunci berulang di bawah pesan, lalu jumlahkan nomor hurufnya berpasangan.
+
 Pesan `SAYA SUKA KOPI`, kunci `KUNCI`, alfabet 26 huruf. Spasi tidak ada di alfabet, sehingga dilewati tanpa memakai huruf kunci.
 
 ![Penyelarasan kunci dengan pesan](../assets/images/vigenere-kunci.svg)
@@ -36,5 +39,19 @@ Kunci yang **sama** dikurangkan. Contoh huruf L dengan kunci N:
 $$
 (11 - 13) \bmod 26 = -2 \bmod 26 = 24 \quad (\text{Y})
 $$
+
+## Penjelasan
+
+**Urutan mengerjakannya:**
+
+1. Tulis pesan tanpa spasi.
+2. Di bawahnya, tulis kunci `KUNCI` berulang sampai sepanjang pesan.
+3. Ubah tiap pasangan menjadi angka (A = 0).
+4. Jumlahkan; jika hasilnya 26 atau lebih, kurangi 26.
+5. Ubah angka kembali menjadi huruf.
+
+Contoh baris `Y` dengan `N`: $24 + 13 = 37$, lalu $37 - 26 = 11$, yaitu `L`.
+
+**Kesalahan yang sering terjadi:** spasi ikut "memakan" satu huruf kunci. Pada aturan halaman ini spasi dilewati. Pengirim dan penerima harus memakai aturan yang sama, atau hasilnya kacau mulai dari spasi pertama.
 
 Berikutnya: [Kuis](kuis.md).

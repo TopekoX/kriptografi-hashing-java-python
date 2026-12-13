@@ -13,6 +13,13 @@ Enkripsi, hashing, pertukaran kunci, dan tanda tangan digital jarang dipakai sen
 5. [Keamanan Wi-Fi](wifi.md)
 6. [Kuis](kuis.md)
 
+**Bab lanjutan**
+
+- [Kode OTP (2FA)](../kode-otp/index.md)
+- [Token Login (JWT)](../token-login/index.md)
+- [SSH](../ssh/index.md)
+- [Enkripsi Ujung ke Ujung](../ujung-ke-ujung/index.md)
+
 **Implementasi**
 
 1. Python: [Kata Sandi dan Berkas](python-sandi.md), [Blockchain Mini](python-blockchain.md), [Jabat Tangan Mini](python-tls.md), [RC4 dan WEP](python-wep.md)

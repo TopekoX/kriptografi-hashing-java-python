@@ -1,5 +1,8 @@
 # Penjumlahan Titik
 
+!!! tip "Bahasa sederhananya"
+    "Menambah" dua titik mengikuti aturan gambar: tarik garis, temukan titik potong ketiga, lalu cerminkan.
+
 "Menjumlahkan" titik bukan menjumlahkan koordinatnya, melainkan aturan geometris.
 
 ![Penjumlahan dan penggandaan titik](../assets/images/ecc-operasi.svg)
@@ -41,5 +44,17 @@ x_3 = 13^2 - 5 - 5 \equiv 6, \qquad y_3 = 13(5 - 6) - 1 \equiv 3
 $$
 
 Jadi $2G = (6, 3)$.
+
+## Penjelasan
+
+**Langkah geometris:**
+
+1. Tarik garis lurus melalui $P$ dan $Q$.
+2. Garis itu memotong kurva di satu titik lagi.
+3. Cerminkan titik tersebut terhadap sumbu x. Hasilnya $P + Q$.
+
+Untuk $P + P$, garisnya adalah garis singgung di $P$.
+
+**Membaca contoh:** $m$ adalah kemiringan garis. Pada modulo 17 tidak ada pembagian, sehingga "dibagi 2" diganti dengan "dikali 9", karena $2 \times 9 = 18$ bersisa 1. Lalu $x_3$ dan $y_3$ dihitung dari $m$, hasilnya titik $(6, 3)$.
 
 Berikutnya: [Double-and-Add](double-add.md).

@@ -1,5 +1,8 @@
 # Triple DES
 
+!!! tip "Bahasa sederhananya"
+    **Triple DES** menjalankan DES tiga kali agar kuncinya efektif lebih panjang, tanpa harus membuat cipher baru.
+
 Untuk memperpanjang umur DES, algoritmanya dijalankan **tiga kali**, biasanya dengan urutan enkripsi, dekripsi, enkripsi (EDE):
 
 $$
@@ -20,5 +23,17 @@ Enkripsi ganda terlihat memberi 112 bit, tetapi serangan ***meet-in-the-middle**
 ## Status sekarang
 
 Triple DES lambat, dan bloknya hanya 64 bit. NIST tidak lagi mengizinkannya untuk enkripsi baru sejak akhir 2023. Penggantinya adalah **AES**.
+
+## Penjelasan
+
+**Urutan EDE** terdengar aneh karena langkah tengahnya "dekripsi". Ingat, dekripsi dengan kunci yang **berbeda** bukan membuka kunci, melainkan mengacak lagi. Alasannya kecocokan dengan sistem lama: jika ketiga kunci sama, hasilnya persis DES tunggal.
+
+**Meet-in-the-middle, secara sederhana.** Pada enkripsi dua kali, penyerang tidak perlu mencoba semua pasangan kunci:
+
+1. Enkripsi plaintext dengan **semua** kunci pertama, catat hasilnya.
+2. Dekripsi ciphertext dengan semua kunci kedua.
+3. Cari hasil yang sama di kedua daftar.
+
+Seperti dua orang menggali terowongan dari dua ujung dan bertemu di tengah. Pekerjaannya sekitar dua kali DES, bukan DES kuadrat.
 
 Berikutnya: [Kriptanalisis Linear](linear.md).

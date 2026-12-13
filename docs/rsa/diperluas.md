@@ -1,5 +1,8 @@
 # Euclidean Diperluas
 
+!!! tip "Bahasa sederhananya"
+    Ini adalah Euclidean yang sambil jalan **mencatat cara mendapatkan hasilnya**, sehingga invers langsung diperoleh.
+
 Selain FPB, algoritma ini mencari $x$ dan $y$ yang memenuhi:
 
 $$
@@ -43,5 +46,17 @@ Pemanggilan turun sampai $b = 0$, lalu nilai $x$ dan $y$ dihitung saat naik kemb
 | `(17, 16)` | `(1, 1, -1)` |
 | `(16, 1)` | `(1, 0, 1)` |
 | `(1, 0)` | `(1, 1, 0)` ← kasus dasar |
+
+## Penjelasan
+
+**Versi sederhana dengan 3 modulo 7:**
+
+1. $7 = 2 \times 3 + 1$.
+2. Balik persamaannya: $1 = 7 - 2 \times 3$.
+3. Koefisien milik 3 adalah $-2$. Karena negatif, tambahkan 7: hasilnya **5**.
+
+Cocok dengan cara coba-coba: $3 \times 5 = 15$, sisa 1.
+
+**Rekursif** artinya fungsi memanggil dirinya dengan angka yang lebih kecil sampai soalnya sepele, lalu jawabannya dirakit saat kembali. Tabel "jejak tumpukan" memperlihatkan perjalanan turun dan naik itu; tidak perlu dihafal.
 
 Berikutnya: [Enkripsi Hibrida dan OAEP](hibrida.md).

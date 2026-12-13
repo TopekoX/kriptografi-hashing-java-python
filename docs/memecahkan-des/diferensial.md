@@ -1,5 +1,8 @@
 # Kriptanalisis Diferensial
 
+!!! tip "Bahasa sederhananya"
+    Penyerang memasukkan **dua pesan yang hampir sama** dan mengamati seberapa berbeda hasilnya. Jika perbedaannya berpola, pola itu membocorkan kunci.
+
 Dipublikasikan Eli Biham dan Adi Shamir sekitar 1990. Perancang DES ternyata sudah mengetahui teknik ini dan memilih isi S-box untuk menahannya.
 
 ## Idenya
@@ -33,5 +36,21 @@ Untuk DES 16 ronde dibutuhkan sekitar $2^{47}$ pasangan **plaintext pilihan**, y
 | Diferensial | $2^{47}$ plaintext pilihan | Tidak |
 
 Yang menjatuhkan DES adalah **kuncinya yang pendek**.
+
+## Penjelasan
+
+**Lambang $\Delta$** (delta) berarti "selisih", di sini dihitung dengan XOR: bit yang berbeda menjadi 1.
+
+```text
+X  = 101010
+X' = 011110
+ΔX = 110100
+```
+
+**Mengapa subkunci tidak mengganggu?** Kedua masukan dicampur kunci yang sama, sehingga bit yang tadinya berbeda tetap berbeda.
+
+**Membaca tabel selisih:** dari 64 percobaan, seharusnya tiap hasil muncul merata. Jika satu hasil muncul jauh lebih sering, itu seperti dadu yang berat sebelah: penyerang punya petunjuk untuk menebak.
+
+Halaman ini konsep lanjutan. Cukup pahami gagasannya; hitungan lengkapnya tidak diperlukan untuk bab berikutnya.
 
 Berikutnya: [Kuis](kuis.md).

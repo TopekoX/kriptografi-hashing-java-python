@@ -1,5 +1,8 @@
 # Algoritma RSA
 
+!!! tip "Bahasa sederhananya"
+    RSA membuat sepasang kunci dari dua bilangan prima rahasia. Mengunci dan membuka sama-sama dilakukan dengan **memangkatkan lalu mengambil sisa bagi**.
+
 ## Membuat kunci
 
 ```mermaid
@@ -39,5 +42,21 @@ Langkah ini memakai teorema Euler. Untuk $m$ yang tidak relatif prima dengan $n$
 ## Ukuran kunci
 
 "RSA 2048 bit" berarti **$n$** berukuran 2048 bit, sehingga $p$ dan $q$ masing-masing sekitar 1024 bit. Saat ini 2048 bit adalah batas minimum; 3072 bit dianjurkan untuk data yang harus aman lama.
+
+## Penjelasan
+
+**Peran tiap huruf:**
+
+| Huruf | Nama | Boleh diketahui? |
+|---|---|---|
+| $p, q$ | Dua prima | Tidak |
+| $n$ | Modulus | Ya |
+| $\varphi$ | Phi dari $n$ | Tidak |
+| $e$ | Pangkat pengunci | Ya |
+| $d$ | Pangkat pembuka | Tidak |
+
+**Urutan cerita:** Bob membuat kunci, lalu mengumumkan $(e, n)$. Alice menghitung $c = m^e \bmod n$ dan mengirim $c$. Bob menghitung $c^d \bmod n$ dan mendapat $m$ kembali.
+
+Bagian "mengapa hasilnya kembali" adalah pembuktian matematis. Pemula boleh melewatinya dulu dan mencoba [contoh angkanya](contoh.md).
 
 Berikutnya: [Contoh Perhitungan](contoh.md).

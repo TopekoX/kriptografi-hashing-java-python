@@ -1,5 +1,8 @@
 # Double-and-Add
 
+!!! tip "Bahasa sederhananya"
+    Cara cepat menjumlahkan sebuah titik ribuan kali: **gandakan** berulang, dan tambah sesekali.
+
 Operasi utama ECC adalah **perkalian skalar**: $kP = P + P + \dots + P$ sebanyak $k$ kali.
 
 Menjumlahkan satu per satu butuh $k - 1$ operasi. Untuk $k$ berukuran 256 bit, itu mustahil.
@@ -27,5 +30,15 @@ Untuk $k$ 256 bit, cukup paling banyak sekitar 512 operasi titik. Jumlahnya seba
 
 !!! warning "Bocoran lewat waktu"
     Versi sederhana ini bekerja lebih lama saat bitnya 1. Penyerang yang mengukur waktu bisa menebak kunci. Pustaka yang baik memakai cara berwaktu tetap.
+
+## Penjelasan
+
+**Analogi:** untuk mencapai 26, lebih cepat menggandakan (1, 3, 6, 13, 26) daripada menambah 1 sebanyak 26 kali.
+
+**Cara mengubah 26 ke biner:** $26 = 16 + 8 + 2$, sehingga ditulis `11010`.
+
+**Membaca tabel:** bit pertama adalah titik awal. Tiap bit berikutnya selalu digandakan; bila bitnya 1, ditambah $P$ sekali. Lima bit cukup dengan 6 operasi, bukan 25.
+
+Untuk kunci 256 bit, penghematannya dari angka yang mustahil menjadi beberapa ratus operasi.
 
 Berikutnya: [Logaritma Diskret pada Kurva](logaritma.md).

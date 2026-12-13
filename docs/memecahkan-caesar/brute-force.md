@@ -1,5 +1,10 @@
 # Serangan Brute Force
 
+!!! tip "Bahasa sederhananya"
+    **Brute force** artinya mencoba semua kemungkinan sampai berhasil. Seperti membuka gembok angka dengan mencoba 000, 001, 002, dan seterusnya.
+
+    Cara ini selalu berhasil. Pertanyaannya hanya: **berapa lama?**
+
 ## Masalahnya: ruang kunci terlalu kecil
 
 **Ruang kunci** (*key space*) adalah himpunan semua kunci yang mungkin. Pada Caesar cipher ukurannya hanya sebesar alfabet:
@@ -38,5 +43,19 @@ flowchart LR
 Langkah ketiga mudah bagi manusia. Agar komputer bisa melakukannya sendiri, ia perlu cara **mengenali bahasa**, misalnya dengan mencocokkan kata-kata terhadap kamus.
 
 Karena kelemahan ini, sistem modern tidak memakai Caesar cipher. AES-128, misalnya, memiliki $2^{128}$ kemungkinan kunci.
+
+## Penjelasan
+
+Pada Caesar cipher, jawabannya "sebentar sekali", karena kuncinya cuma 26. Contoh penyerang yang menangkap `LEX`:
+
+| Kunci dicoba | Hasil |
+|---:|---|
+| 1 | KDW |
+| 2 | JCV |
+| 3 | **IBU** ← terbaca |
+
+Penyerang tidak perlu tahu kunci aslinya. Ia cukup mencari hasil yang membentuk kata.
+
+**Intinya:** sebuah cipher hanya aman jika jumlah kuncinya begitu banyak sehingga mustahil dicoba semua. Itu syarat **pertama**, belum tentu cukup, seperti akan terlihat pada analisis frekuensi.
 
 Berikutnya: [Kuis Brute Force](kuis-brute-force.md).

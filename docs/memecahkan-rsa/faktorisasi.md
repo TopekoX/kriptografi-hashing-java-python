@@ -1,5 +1,8 @@
 # Serangan Faktorisasi
 
+!!! tip "Bahasa sederhananya"
+    Untuk membongkar RSA, penyerang harus menemukan **dua prima penyusun $n$**. Begitu ketemu, semua rahasia ikut terbuka.
+
 Penyadap mengetahui kunci publik $(e, n)$ dan ciphertext $c$. Yang dicari adalah $d$:
 
 ```mermaid
@@ -31,5 +34,13 @@ Perkiraan langkahnya sekitar $\sqrt{p}$:
 | 1024 bit | sekitar $2^{512}$, mustahil |
 
 Setiap tambahan 8 bit membuat pekerjaan bertambah belasan kali lipat.
+
+## Penjelasan
+
+**Pada kunci contoh** ($n = 2773$, $e = 17$), penyerang mencoba membagi: 2773 habis dibagi 47, menghasilkan 59. Lalu ia menghitung $46 \times 58 = 2668$ dan mencari invers 17, mendapat $d = 157$. Persis kunci privat pemilik.
+
+**Membaca tabel Pollard rho:** angka "bit" adalah panjang prima, "langkah" adalah kerja yang dibutuhkan. Prima 40 bit masih selesai sekejap di laptop. Prima 1024 bit membutuhkan kerja yang tidak akan selesai.
+
+Jadi keamanan RSA bergantung pada **ukuran**, bukan kerahasiaan caranya.
 
 Berikutnya: [Prima Berdekatan](fermat.md).

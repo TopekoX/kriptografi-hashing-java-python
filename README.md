@@ -4,11 +4,32 @@ Materi belajar kriptografi dan hashing dengan contoh implementasi dalam bahasa J
 
 **Situs:** https://topekox.my.id/kriptografi-hashing-java-python/
 
-> **Status:** dalam penyusunan. Bab yang tersedia: Dasar-Dasar Kriptografi, Caesar Cipher, Memecahkan Caesar Cipher, Deteksi Bahasa, Vigenère Cipher, Memecahkan Vigenère Cipher, One-Time Pad, Memecahkan One-Time Pad, DES, Memecahkan DES, AES, Memecahkan AES, Kriptografi Asimetris, Aritmetika Modular, Diffie-Hellman, Memecahkan Diffie-Hellman, RSA, Memecahkan RSA, Kriptografi Kurva Eliptik, Memecahkan Kurva Eliptik, Hashing, dan Penerapan Kriptografi.
+Tiap bab berisi teori dengan penjelasan untuk pemula, contoh hitungan manual, ilustrasi, kuis, serta program Java dan Python yang bisa dijalankan.
 
-## Instalasi
+## Isi materi
 
-Membutuhkan Python 3.12 atau lebih baru. Contoh kode Java membutuhkan Java 17 atau lebih baru.
+| Kelompok | Bab |
+|---|---|
+| Pengantar | Dasar-Dasar Kriptografi |
+| Kriptografi simetris | Caesar Cipher, Memecahkan Caesar Cipher, Deteksi Bahasa, Vigenère Cipher, Memecahkan Vigenère Cipher, Substitusi dan Transposisi, One-Time Pad, Memecahkan One-Time Pad, DES, Memecahkan DES, AES, Memecahkan AES, Mode Operasi, Cipher Aliran, Autentikasi Pesan |
+| Kriptografi asimetris | Kriptografi Asimetris, Aritmetika Modular, Diffie-Hellman, Memecahkan Diffie-Hellman, ElGamal, RSA, Memecahkan RSA, Kurva Eliptik, Memecahkan Kurva Eliptik, Tanda Tangan Digital, Sertifikat dan PKI, Kriptografi Pasca-Kuantum |
+| Hashing | Hashing, SHA-256, SHA-3, Memecahkan Hash, Turunan Kunci, Pohon Merkle |
+| Penerapan | Penerapan Kriptografi, Kode OTP (2FA), Token Login (JWT), SSH, Enkripsi Ujung ke Ujung |
+
+## Menjalankan contoh kode
+
+Contoh kode hanya memakai pustaka bawaan, jadi tidak ada paket yang perlu dipasang. Dibutuhkan JDK 17 atau lebih baru dan Python 3.9 atau lebih baru.
+
+```bash
+cd examples/java && java CaesarCipher.java
+cd examples/python && python3 caesar.py
+```
+
+Program di repo ini dibuat untuk belajar. Jangan dipakai untuk mengamankan data sungguhan.
+
+## Membangun situs
+
+Bagian ini hanya untuk menjalankan atau mengubah situsnya. Membutuhkan Python 3.12 atau lebih baru.
 
 Linux/macOS:
 
@@ -39,9 +60,10 @@ mkdocs build --strict   # hasil di site/; gagal jika ada tautan rusak atau perin
 mkdocs.yml        identitas situs, tema, navigasi, ekstensi
 requirements.txt
 docs/             halaman yang dipublikasikan
-  index.md        beranda1
+  index.md        beranda
   stylesheets/    penyesuaian tampilan
   javascripts/    konfigurasi MathJax dan Mermaid
+  assets/images/  ilustrasi
   assets/vendor/  library Mermaid (disertakan di repo)
 examples/         kode sumber contoh, disisipkan ke halaman lewat snippet
 ```

@@ -1,5 +1,8 @@
 # Kunci Publik dan Privat
 
+!!! tip "Bahasa sederhananya"
+    Setiap orang punya **dua kunci**: satu boleh disebar ke siapa saja, satu disimpan sendiri. Yang dikunci dengan yang satu hanya bisa dibuka dengan yang lain.
+
 Setiap orang memiliki dua kunci yang **berpasangan**:
 
 | Kunci | Siapa yang boleh tahu | Untuk kerahasiaan | Untuk tanda tangan |
@@ -29,5 +32,18 @@ Kunci privat **tidak pernah dikirim**.
 ## Bukan pengganti cipher simetris
 
 Operasi asimetris jauh lebih lambat. Dalam praktik keduanya digabung (*hybrid*): kriptografi asimetris menyepakati atau mengirim kunci, lalu AES mengenkripsi datanya.
+
+## Penjelasan
+
+**Analogi kotak surat.** Kotak surat di depan rumah Bob punya lubang: siapa pun bisa **memasukkan** surat (kunci publik). Hanya Bob yang punya anak kunci untuk **mengambilnya** (kunci privat).
+
+**Membaca tabel:** arah pemakaian bergantung pada tujuan.
+
+| Tujuan | Yang dipakai lebih dulu |
+|---|---|
+| Mengirim rahasia ke Bob | Kunci **publik** Bob |
+| Membuktikan "ini dari saya" | Kunci **privat** sendiri |
+
+Alice dan Bob tidak perlu bertemu untuk berbagi rahasia, karena yang dikirim lewat jalan umum hanya kunci publik.
 
 Berikutnya: [Fungsi Pintu Rahasia](pintu-rahasia.md).

@@ -1,5 +1,8 @@
 # AddRoundKey dan Ekspansi Kunci
 
+!!! tip "Bahasa sederhananya"
+    Kunci rahasia dicampurkan ke data di **setiap ronde**. Karena ada 11 pencampuran, kunci 16 byte harus diperbanyak menjadi 11 kunci ronde.
+
 ## AddRoundKey
 
 State di-[XOR](../one-time-pad/xor.md) dengan kunci ronde 16 byte. Hanya langkah inilah yang melibatkan kunci.
@@ -28,5 +31,21 @@ Kunci `2B7E1516 28AED2A6 ABF71588 09CF4F3C`:
 | XOR $w_0$ = `2B7E1516` | `A0FAFE17` |
 
 AES-256 memakai pola serupa dengan jarak 8 word, ditambah satu langkah S-box di tengahnya.
+
+## Penjelasan
+
+**AddRoundKey** hanyalah XOR byte demi byte antara kotak data dan kotak kunci. Tanpa langkah ini, siapa pun bisa membalik AES, karena tabel dan geserannya diketahui umum.
+
+**Ekspansi kunci** bekerja seperti deret: kata berikutnya dibuat dari kata-kata sebelumnya. *Word* berarti kelompok 4 byte.
+
+**Mengikuti contoh $w_4$:**
+
+1. Ambil kata terakhir, `09 CF 4F 3C`.
+2. Putar: byte pertama pindah ke belakang, `CF 4F 3C 09`.
+3. Tukar tiap byte lewat S-box.
+4. Campur dengan konstanta ronde.
+5. Campur dengan kata pertama.
+
+Penerima yang punya kunci yang sama akan menghasilkan 11 kunci ronde yang sama persis.
 
 Berikutnya: [Dekripsi](dekripsi.md).

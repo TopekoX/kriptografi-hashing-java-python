@@ -1,5 +1,8 @@
 # Mengapa Brute Force Tidak Berguna?
 
+!!! tip "Bahasa sederhananya"
+    Biasanya penyerang tahu ia berhasil saat hasil bukaannya terbaca. Pada OTP, **semua** pesan yang masuk akal bisa muncul, sehingga ia tidak pernah tahu mana yang benar.
+
 ## Ruang kunci
 
 | Cipher | Jumlah kunci (alfabet 26 huruf) |
@@ -29,5 +32,13 @@ flowchart LR
     C --> K2[Kunci 2] --> P2[Pesan B]
     C --> K3[Kunci 3] --> P3[Pesan C]
 ```
+
+## Penjelasan
+
+**Analogi:** Anda menemukan kertas berisi "_ _ _ _ _". Anda bisa mengisinya dengan `MAKAN`, `TIDUR`, atau `PERGI`. Semuanya pas lima huruf, dan kertas itu tidak memberi tahu apa pun selain panjangnya.
+
+Ciphertext OTP berada pada keadaan yang sama. Yang bocor hanya **panjang** pesan.
+
+Bandingkan dengan Caesar: dari 26 percobaan, biasanya hanya satu yang berbentuk kata. Di situlah penyerang menang. OTP menutup celah itu.
 
 Berikutnya: [Kerahasiaan Sempurna Shannon](shannon.md).

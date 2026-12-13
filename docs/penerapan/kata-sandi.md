@@ -1,5 +1,8 @@
 # Menyimpan Kata Sandi
 
+!!! tip "Bahasa sederhananya"
+    Server tidak menyimpan kata sandi Anda, hanya **hasil olahannya**. Saat masuk, ketikan Anda diolah dengan cara yang sama lalu dicocokkan.
+
 Aplikasi **tidak boleh** menyimpan kata sandi apa adanya. Jika basis data bocor, semua akun langsung terbuka.
 
 ## Tahap demi tahap
@@ -27,5 +30,13 @@ flowchart LR
 ```
 
 Server tidak pernah perlu "membuka" kata sandi.
+
+## Penjelasan
+
+**Cerita kebocoran:** basis data dicuri. Jika sandi disimpan polos, pencuri langsung membacanya dan mencobanya di surel Anda. Jika disimpan sebagai hash lambat bersalt, ia harus menebak satu per satu untuk tiap akun.
+
+**Membaca diagram:** sandi yang diketik dan salt tersimpan masuk ke PBKDF2; hasilnya dibandingkan dengan yang tersimpan.
+
+Itu sebabnya situs yang baik tidak bisa mengirimkan kata sandi lama Anda, hanya bisa membuat yang baru.
 
 Berikutnya: [Memeriksa Keutuhan Berkas](berkas.md).

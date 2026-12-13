@@ -1,5 +1,8 @@
 # Fungsi Ronde dan S-box
 
+!!! tip "Bahasa sederhananya"
+    Fungsi ronde adalah "dapur" DES: setengah data dicampur dengan subkunci, lalu diganti lewat tabel pengganti bernama **S-box**.
+
 Fungsi $f$ mengolah paruh kanan (32 bit) dengan subkunci (48 bit):
 
 ```mermaid
@@ -48,5 +51,20 @@ Plaintext `0123456789ABCDEF`, kunci `133457799BBCDFF1` (heksadesimal):
 | Keluaran S-box | `5C82B597` |
 | Setelah P | `234AA9BB` |
 | $R_1 = L_0 \oplus$ P | `EF4A6544` |
+
+## Penjelasan
+
+**Empat langkah dengan bahasa sehari-hari:**
+
+| Langkah | Ibaratnya | Mengapa perlu |
+|---|---|---|
+| Ekspansi | Memfotokopi beberapa bit | Agar ukurannya sama dengan subkunci |
+| XOR kunci | Membubuhkan bumbu rahasia | Hasilnya bergantung pada kunci |
+| S-box | Menukar lewat kamus sandi | Membuat hubungan yang rumit |
+| Permutasi P | Mengocok posisi | Agar pengaruhnya menyebar |
+
+**Cara membaca S-box** dengan `011000`: ambil bit paling kiri dan paling kanan (`0` dan `0`) sebagai nomor baris, empat bit di tengah (`1100`) sebagai nomor kolom. Cari angka pada pertemuannya, yaitu 5. Enam bit masuk, empat bit keluar.
+
+Tabel "contoh ronde pertama" boleh dibaca dari atas ke bawah: tiap baris adalah hasil satu langkah. Angkanya ditulis heksadesimal agar ringkas.
 
 Berikutnya: [Dekripsi](dekripsi.md).

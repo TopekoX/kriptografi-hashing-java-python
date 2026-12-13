@@ -1,5 +1,8 @@
 # Kerahasiaan Sempurna Shannon
 
+!!! tip "Bahasa sederhananya"
+    "Kerahasiaan sempurna" artinya: setelah mengintip pesan terkunci, penyerang **tidak tahu lebih banyak** daripada sebelum mengintip.
+
 Claude Shannon merumuskan ***perfect secrecy***: melihat ciphertext **tidak mengubah** pengetahuan penyerang tentang pesan.
 
 $$
@@ -32,5 +35,18 @@ Tetap 90%. Ciphertext tidak memberi **informasi baru**.
 ## Syaratnya
 
 Agar ini berlaku, banyaknya kunci harus **minimal sebanyak** kemungkinan pesan. Pada OTP, ruang pesan, ruang kunci, dan ruang ciphertext sama besar, dan setiap kunci sama mungkin. Ukuran yang sama saja tidak cukup; kuncinya juga harus acak merata.
+
+## Penjelasan
+
+**Membaca tabel satu bit.** Sebelum melihat apa pun, penyerang menduga "serang" 90%. Lalu ia menangkap $c = 0$. Ada dua cerita yang menghasilkan 0:
+
+| Cerita | Peluang |
+|---|---:|
+| Pesan 1 dan kunci 1 | 0,45 |
+| Pesan 0 dan kunci 0 | 0,05 |
+
+Bagian cerita "serang" adalah $0{,}45$ dari $0{,}50$, yaitu **90%**, persis seperti dugaan awalnya. Ciphertext tidak mengubah apa-apa.
+
+Lambang $P(M = m \mid C = c)$ dibaca "peluang pesannya $m$, **setelah diketahui** ciphertext-nya $c$".
 
 Berikutnya: [Kelemahan dalam Praktik](kelemahan.md).

@@ -118,6 +118,17 @@ nav:
           - Mempersempit Ruang Kunci: memecahkan-vigenere/ruang-kunci.md
       - Implementasi Python: memecahkan-vigenere/implementasi-python.md
       - Implementasi Java: memecahkan-vigenere/implementasi-java.md
+  - Substitusi dan Transposisi:
+      - substitusi-transposisi/index.md
+      - Teori:
+          - "Apa itu Substitusi dan Transposisi?": substitusi-transposisi/apa-itu.md
+          - "Substitusi Monoalfabet": substitusi-transposisi/substitusi.md
+          - "Transposisi Kolom": substitusi-transposisi/transposisi.md
+          - "Menggabungkan Keduanya": substitusi-transposisi/gabungan.md
+          - "Cara Memecahkannya": substitusi-transposisi/serangan.md
+          - "Kuis": substitusi-transposisi/kuis.md
+      - Implementasi Python: substitusi-transposisi/implementasi-python.md
+      - Implementasi Java: substitusi-transposisi/implementasi-java.md
   - One-Time Pad:
       - one-time-pad/index.md
       - Teori:
@@ -200,6 +211,41 @@ nav:
           - Kuis: memecahkan-aes/kuis.md
       - Implementasi Python: memecahkan-aes/implementasi-python.md
       - Implementasi Java: memecahkan-aes/implementasi-java.md
+  - Mode Operasi:
+      - mode-operasi/index.md
+      - Teori:
+          - "Apa itu Mode Operasi?": mode-operasi/apa-itu.md
+          - "Mengapa Mode Penting": mode-operasi/mengapa.md
+          - "Cara Kerja CBC dan CTR": mode-operasi/rinci.md
+          - "CBC, CFB, OFB, CTR": mode-operasi/mode.md
+          - "Contoh Perhitungan": mode-operasi/contoh.md
+          - "Manipulasi Ciphertext": mode-operasi/manipulasi.md
+          - "Kuis": mode-operasi/kuis.md
+      - Implementasi Python: mode-operasi/implementasi-python.md
+      - Implementasi Java: mode-operasi/implementasi-java.md
+  - Cipher Aliran:
+      - cipher-aliran/index.md
+      - Teori:
+          - "Apa itu Cipher Aliran?": cipher-aliran/apa-itu.md
+          - "Blok dan Aliran": cipher-aliran/blok-aliran.md
+          - "LFSR": cipher-aliran/lfsr.md
+          - "Contoh Perhitungan": cipher-aliran/contoh.md
+          - "ChaCha20": cipher-aliran/chacha20.md
+          - "Kuis": cipher-aliran/kuis.md
+      - Implementasi Python: cipher-aliran/implementasi-python.md
+      - Implementasi Java: cipher-aliran/implementasi-java.md
+  - Autentikasi Pesan:
+      - autentikasi-pesan/index.md
+      - Teori:
+          - "Apa itu Autentikasi Pesan?": autentikasi-pesan/apa-itu.md
+          - "MAC": autentikasi-pesan/mac.md
+          - "Contoh: MAC yang Buruk": autentikasi-pesan/contoh.md
+          - "HMAC": autentikasi-pesan/hmac.md
+          - "Serangan": autentikasi-pesan/serangan.md
+          - "Enkripsi Terautentikasi": autentikasi-pesan/aead.md
+          - "Kuis": autentikasi-pesan/kuis.md
+      - Implementasi Python: autentikasi-pesan/implementasi-python.md
+      - Implementasi Java: autentikasi-pesan/implementasi-java.md
   - Kriptografi Asimetris:
       - kriptografi-asimetris/index.md
       - Teori:
@@ -252,6 +298,18 @@ nav:
           - Kuis: memecahkan-diffie-hellman/kuis.md
       - Implementasi Python: memecahkan-diffie-hellman/implementasi-python.md
       - Implementasi Java: memecahkan-diffie-hellman/implementasi-java.md
+  - ElGamal:
+      - elgamal/index.md
+      - Teori:
+          - "Apa itu ElGamal?": elgamal/apa-itu.md
+          - "Algoritma": elgamal/algoritma.md
+          - "Mengapa Berhasil": elgamal/mengapa.md
+          - "Contoh Perhitungan": elgamal/contoh.md
+          - "RSA, DH, dan ElGamal": elgamal/perbandingan.md
+          - "Sifat dan Kelemahan": elgamal/kelemahan.md
+          - "Kuis": elgamal/kuis.md
+      - Implementasi Python: elgamal/implementasi-python.md
+      - Implementasi Java: elgamal/implementasi-java.md
   - RSA:
       - rsa/index.md
       - Teori:
@@ -310,6 +368,43 @@ nav:
           - Kuis: memecahkan-kurva-eliptik/kuis.md
       - Implementasi Python: memecahkan-kurva-eliptik/implementasi-python.md
       - Implementasi Java: memecahkan-kurva-eliptik/implementasi-java.md
+  - Tanda Tangan Digital:
+      - tanda-tangan/index.md
+      - Teori:
+          - "Apa itu Tanda Tangan Digital?": tanda-tangan/apa-itu.md
+          - "Cara Kerja": tanda-tangan/cara-kerja.md
+          - "Contoh Perhitungan": tanda-tangan/contoh.md
+          - "Tanda Tangan RSA": tanda-tangan/rsa.md
+          - "RSA-PSS": tanda-tangan/pss.md
+          - "Memilih Algoritma": tanda-tangan/algoritma.md
+          - "Serangan dan Kesalahan": tanda-tangan/serangan.md
+          - "Kuis": tanda-tangan/kuis.md
+      - Implementasi Python: tanda-tangan/implementasi-python.md
+      - Implementasi Java: tanda-tangan/implementasi-java.md
+  - Sertifikat dan PKI:
+      - pki/index.md
+      - Teori:
+          - "Apa itu PKI?": pki/apa-itu.md
+          - "Sertifikat Digital": pki/sertifikat.md
+          - "Penerbitan Sertifikat": pki/penerbitan.md
+          - "Rantai Kepercayaan": pki/rantai.md
+          - "Contoh Pemeriksaan": pki/contoh.md
+          - "Praktik OpenSSL": pki/praktik.md
+          - "Kuis": pki/kuis.md
+      - Implementasi Python: pki/implementasi-python.md
+      - Implementasi Java: pki/implementasi-java.md
+  - Pasca-Kuantum:
+      - pasca-kuantum/index.md
+      - Teori:
+          - "Apa itu Komputer Kuantum?": pasca-kuantum/apa-itu.md
+          - "Ancaman Kuantum": pasca-kuantum/ancaman.md
+          - "Contoh Perhitungan": pasca-kuantum/contoh.md
+          - "Standar Baru": pasca-kuantum/standar.md
+          - "Berbasis Hash": pasca-kuantum/lamport.md
+          - "Berbasis Kisi": pasca-kuantum/lwe.md
+          - "Kuis": pasca-kuantum/kuis.md
+      - Implementasi Python: pasca-kuantum/implementasi-python.md
+      - Implementasi Java: pasca-kuantum/implementasi-java.md
   - Hashing:
       - hashing/index.md
       - Teori:
@@ -324,6 +419,60 @@ nav:
       - Implementasi Java:
           - Menghitung Hash: hashing/java-hash.md
           - Mencari Tabrakan: hashing/java-tabrakan.md
+  - SHA-256:
+      - sha256/index.md
+      - Teori:
+          - "Apa itu SHA-256?": sha256/apa-itu.md
+          - "Konstruksi Merkle-Damgård": sha256/merkle-damgard.md
+          - "Padding dan Jadwal Pesan": sha256/padding.md
+          - "Fungsi Kompresi": sha256/kompresi.md
+          - "Kuis": sha256/kuis.md
+      - Implementasi Python: sha256/implementasi-python.md
+      - Implementasi Java: sha256/implementasi-java.md
+  - SHA-3:
+      - sha3/index.md
+      - Teori:
+          - "Apa itu SHA-3?": sha3/apa-itu.md
+          - "Konstruksi Spons": sha3/spons.md
+          - "Permutasi Keccak": sha3/keccak.md
+          - "Contoh Padding dan SHAKE": sha3/shake.md
+          - "Kuis": sha3/kuis.md
+      - Implementasi Python: sha3/implementasi-python.md
+      - Implementasi Java: sha3/implementasi-java.md
+  - Memecahkan Hash:
+      - memecahkan-hash/index.md
+      - Teori:
+          - "Apa yang Bisa Diserang?": memecahkan-hash/apa-itu.md
+          - "Brute Force dan Kamus": memecahkan-hash/tebak.md
+          - "Tabel Pelangi": memecahkan-hash/pelangi.md
+          - "Length Extension": memecahkan-hash/length-extension.md
+          - "Tabrakan di Dunia Nyata": memecahkan-hash/tabrakan.md
+          - "Kuis": memecahkan-hash/kuis.md
+      - Implementasi Python: memecahkan-hash/implementasi-python.md
+      - Implementasi Java: memecahkan-hash/implementasi-java.md
+  - Turunan Kunci:
+      - turunan-kunci/index.md
+      - Teori:
+          - "Apa itu KDF?": turunan-kunci/apa-itu.md
+          - "PBKDF2": turunan-kunci/pbkdf2.md
+          - "Contoh Perhitungan": turunan-kunci/contoh.md
+          - "scrypt dan Argon2": turunan-kunci/memori.md
+          - "Menyimpan dan Memilih": turunan-kunci/memilih.md
+          - "HKDF": turunan-kunci/hkdf.md
+          - "Kuis": turunan-kunci/kuis.md
+      - Implementasi Python: turunan-kunci/implementasi-python.md
+      - Implementasi Java: turunan-kunci/implementasi-java.md
+  - Pohon Merkle:
+      - pohon-merkle/index.md
+      - Teori:
+          - "Apa itu Pohon Merkle?": pohon-merkle/apa-itu.md
+          - "Membangun Pohon": pohon-merkle/membangun.md
+          - "Contoh Perhitungan": pohon-merkle/contoh.md
+          - "Bukti Keanggotaan": pohon-merkle/bukti.md
+          - "Di Dunia Nyata": pohon-merkle/penerapan.md
+          - "Kuis": pohon-merkle/kuis.md
+      - Implementasi Python: pohon-merkle/implementasi-python.md
+      - Implementasi Java: pohon-merkle/implementasi-java.md
   - Penerapan Kriptografi:
       - penerapan/index.md
       - Teori:
@@ -343,6 +492,48 @@ nav:
           - Blockchain Mini: penerapan/java-blockchain.md
           - Jabat Tangan Mini: penerapan/java-tls.md
           - RC4 dan WEP: penerapan/java-wep.md
+  - Kode OTP (2FA):
+      - kode-otp/index.md
+      - Teori:
+          - "Apa itu Kode OTP?": kode-otp/apa-itu.md
+          - "Cara Kerja": kode-otp/cara-kerja.md
+          - "Contoh Perhitungan": kode-otp/contoh.md
+          - "Keamanan OTP": kode-otp/keamanan.md
+          - "Kuis": kode-otp/kuis.md
+      - Implementasi Python: kode-otp/implementasi-python.md
+      - Implementasi Java: kode-otp/implementasi-java.md
+  - Token Login (JWT):
+      - token-login/index.md
+      - Teori:
+          - "Apa itu Token Login?": token-login/apa-itu.md
+          - "Isi Token": token-login/isi-token.md
+          - "Contoh Perhitungan": token-login/contoh.md
+          - "Serangan dan Praktik Aman": token-login/serangan.md
+          - "Kuis": token-login/kuis.md
+      - Implementasi Python: token-login/implementasi-python.md
+      - Implementasi Java: token-login/implementasi-java.md
+  - SSH:
+      - ssh/index.md
+      - Teori:
+          - "Apa itu SSH?": ssh/apa-itu.md
+          - "Cara Kerja": ssh/cara-kerja.md
+          - "Contoh Perhitungan": ssh/contoh.md
+          - "Praktik": ssh/praktik.md
+          - "Keamanan SSH": ssh/keamanan.md
+          - "Kuis": ssh/kuis.md
+      - Implementasi Python: ssh/implementasi-python.md
+      - Implementasi Java: ssh/implementasi-java.md
+  - Enkripsi Ujung ke Ujung:
+      - ujung-ke-ujung/index.md
+      - Teori:
+          - "Apa itu Enkripsi Ujung ke Ujung?": ujung-ke-ujung/apa-itu.md
+          - "Cara Kerja": ujung-ke-ujung/cara-kerja.md
+          - "Kunci yang Terus Berganti": ujung-ke-ujung/ratchet.md
+          - "Contoh Perhitungan": ujung-ke-ujung/contoh.md
+          - "Batas Perlindungan": ujung-ke-ujung/batas.md
+          - "Kuis": ujung-ke-ujung/kuis.md
+      - Implementasi Python: ujung-ke-ujung/implementasi-python.md
+      - Implementasi Java: ujung-ke-ujung/implementasi-java.md
 
 # --- Plugins ----------------------------------------------------------------
 plugins:
@@ -396,6 +587,7 @@ extra_javascript:
   - assets/vendor/mermaid/mermaid.min.js
   - javascripts/mermaid-config.js
   - javascripts/mathjax.js
+  - javascripts/tautan-repo.js
   # Pinned MathJax; requires network access (CDN). See README for vendoring.
   - https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js
 
