@@ -57,14 +57,14 @@
 /*
  * Pembatas kelompok bab di sidebar.
  * Nomor nth-child = urutan di `nav` (mkdocs.yml): 4 = bab simetris pertama,
- * 15 = bab asimetris pertama,
- * 23 = bab hashing pertama,
- * 24 = bab penerapan pertama. Sesuaikan jika ada bab yang disisipkan sebelumnya.
+ * 19 = bab asimetris pertama,
+ * 31 = bab hashing pertama,
+ * 37 = bab penerapan pertama. Sesuaikan jika ada bab yang disisipkan sebelumnya.
  */
 .md-nav--primary > .md-nav__list > .md-nav__item:nth-child(4)::before,
-.md-nav--primary > .md-nav__list > .md-nav__item:nth-child(15)::before,
-.md-nav--primary > .md-nav__list > .md-nav__item:nth-child(23)::before,
-.md-nav--primary > .md-nav__list > .md-nav__item:nth-child(24)::before {
+.md-nav--primary > .md-nav__list > .md-nav__item:nth-child(19)::before,
+.md-nav--primary > .md-nav__list > .md-nav__item:nth-child(31)::before,
+.md-nav--primary > .md-nav__list > .md-nav__item:nth-child(37)::before {
   display: block;
   margin-top: 0.6rem;
   padding: 0.8rem 0 0.2rem;
@@ -79,24 +79,24 @@
   content: "Kriptografi Simetris";
 }
 
-.md-nav--primary > .md-nav__list > .md-nav__item:nth-child(15)::before {
+.md-nav--primary > .md-nav__list > .md-nav__item:nth-child(19)::before {
   content: "Kriptografi Asimetris";
 }
 
-.md-nav--primary > .md-nav__list > .md-nav__item:nth-child(23)::before {
+.md-nav--primary > .md-nav__list > .md-nav__item:nth-child(31)::before {
   content: "Hashing";
 }
 
-.md-nav--primary > .md-nav__list > .md-nav__item:nth-child(24)::before {
+.md-nav--primary > .md-nav__list > .md-nav__item:nth-child(37)::before {
   content: "Penerapan";
 }
 
 /* Di menu ponsel, setiap item sudah berjarak penuh: beri padding samping. */
 @media screen and (max-width: 76.234375em) {
   .md-nav--primary > .md-nav__list > .md-nav__item:nth-child(4)::before,
-  .md-nav--primary > .md-nav__list > .md-nav__item:nth-child(15)::before,
-  .md-nav--primary > .md-nav__list > .md-nav__item:nth-child(23)::before,
-  .md-nav--primary > .md-nav__list > .md-nav__item:nth-child(24)::before {
+  .md-nav--primary > .md-nav__list > .md-nav__item:nth-child(19)::before,
+  .md-nav--primary > .md-nav__list > .md-nav__item:nth-child(31)::before,
+  .md-nav--primary > .md-nav__list > .md-nav__item:nth-child(37)::before {
     margin-top: 0;
     padding: 0.8rem 0.8rem 0.4rem;
   }
