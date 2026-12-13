@@ -25,6 +25,7 @@ Materi belajar kriptografi dan hashing dengan contoh implementasi dalam bahasa J
 ### Kriptografi Asimetris (Public Key)
 
 13. [Kriptografi Asimetris](kriptografi-asimetris/index.md)
+14. [Aritmetika Modular](aritmetika-modular/index.md)
 
 ### Hashing
 

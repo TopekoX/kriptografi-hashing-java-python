@@ -4,7 +4,7 @@ Materi belajar kriptografi dan hashing dengan contoh implementasi dalam bahasa J
 
 **Situs:** https://topekox.my.id/kriptografi-hashing-java-python/
 
-> **Status:** dalam penyusunan. Bab yang tersedia: Dasar-Dasar Kriptografi, Caesar Cipher, Memecahkan Caesar Cipher, Deteksi Bahasa, Vigenère Cipher, Memecahkan Vigenère Cipher, One-Time Pad, Memecahkan One-Time Pad, DES, Memecahkan DES, AES, Memecahkan AES, dan Kriptografi Asimetris.
+> **Status:** dalam penyusunan. Bab yang tersedia: Dasar-Dasar Kriptografi, Caesar Cipher, Memecahkan Caesar Cipher, Deteksi Bahasa, Vigenère Cipher, Memecahkan Vigenère Cipher, One-Time Pad, Memecahkan One-Time Pad, DES, Memecahkan DES, AES, Memecahkan AES, Kriptografi Asimetris, dan Aritmetika Modular.
 
 ## Instalasi
 

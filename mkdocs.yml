@@ -208,6 +208,26 @@ nav:
           - Kuis: kriptografi-asimetris/kuis.md
       - Implementasi Python: kriptografi-asimetris/implementasi-python.md
       - Implementasi Java: kriptografi-asimetris/implementasi-java.md
+  - Aritmetika Modular:
+      - aritmetika-modular/index.md
+      - Teori:
+          - Modulo dan Kongruensi: aritmetika-modular/modulo.md
+          - Prima dan Teorema Fermat: aritmetika-modular/prima.md
+          - Uji Keprimaan: aritmetika-modular/uji-prima.md
+          - Faktorisasi: aritmetika-modular/faktorisasi.md
+          - Logaritma Diskret: aritmetika-modular/logaritma-diskret.md
+          - Mengapa Bilangan Prima?: aritmetika-modular/mengapa-prima.md
+          - Kuis: aritmetika-modular/kuis.md
+      - Implementasi Python:
+          - Uji Prima Naif: aritmetika-modular/python-prima.md
+          - Fermat dan Miller-Rabin: aritmetika-modular/python-prima-lanjutan.md
+          - Faktorisasi: aritmetika-modular/python-faktorisasi.md
+          - Logaritma Diskret: aritmetika-modular/python-logaritma.md
+      - Implementasi Java:
+          - Uji Prima Naif: aritmetika-modular/java-prima.md
+          - Fermat dan Miller-Rabin: aritmetika-modular/java-prima-lanjutan.md
+          - Faktorisasi: aritmetika-modular/java-faktorisasi.md
+          - Logaritma Diskret: aritmetika-modular/java-logaritma.md
 
 # --- Plugins ----------------------------------------------------------------
 plugins:
