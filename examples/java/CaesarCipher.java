@@ -3,7 +3,7 @@ import java.util.Locale;
 public class CaesarCipher {
     // --8<-- [start:alfabet]
     // Spasi ada di indeks 0, lalu A di indeks 1, B di indeks 2, dan seterusnya
-    private static final String ALFABET = " ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+    public static final String ALFABET = " ABCDEFGHIJKLMNOPQRSTUVWXYZ";
     private static final int KUNCI = 3;
     // --8<-- [end:alfabet]
 

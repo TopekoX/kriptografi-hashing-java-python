@@ -53,3 +53,37 @@
     scroll-behavior: auto !important;
   }
 }
+
+/*
+ * Pembatas kelompok bab di sidebar.
+ * Nomor nth-child = urutan di `nav` (mkdocs.yml): 3 = bab simetris pertama,
+ * 14 = bab asimetris pertama. Sesuaikan jika ada bab yang disisipkan sebelumnya.
+ */
+.md-nav--primary > .md-nav__list > .md-nav__item:nth-child(3)::before,
+.md-nav--primary > .md-nav__list > .md-nav__item:nth-child(14)::before {
+  display: block;
+  margin-top: 0.6rem;
+  padding: 0.8rem 0 0.2rem;
+  color: var(--md-default-fg-color--light);
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.md-nav--primary > .md-nav__list > .md-nav__item:nth-child(3)::before {
+  content: "Kriptografi Simetris";
+}
+
+.md-nav--primary > .md-nav__list > .md-nav__item:nth-child(14)::before {
+  content: "Kriptografi Asimetris";
+}
+
+/* Di menu ponsel, setiap item sudah berjarak penuh: beri padding samping. */
+@media screen and (max-width: 76.234375em) {
+  .md-nav--primary > .md-nav__list > .md-nav__item:nth-child(3)::before,
+  .md-nav--primary > .md-nav__list > .md-nav__item:nth-child(14)::before {
+    margin-top: 0;
+    padding: 0.8rem 0.8rem 0.4rem;
+  }
+}

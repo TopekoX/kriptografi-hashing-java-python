@@ -12,7 +12,6 @@ theme:
   language: id
   font: false # system fonts; no Google Fonts request
   features:
-    - navigation.sections
     - navigation.indexes
     - navigation.path # breadcrumbs
     - navigation.footer # previous / next links
@@ -70,6 +69,145 @@ nav:
           - Enkripsi: caesar-cipher/java-enkripsi.md
           - Dekripsi: caesar-cipher/java-dekripsi.md
           - Pengujian: caesar-cipher/java-pengujian.md
+  - Memecahkan Caesar Cipher:
+      - memecahkan-caesar/index.md
+      - Brute Force:
+          - Serangan Brute Force: memecahkan-caesar/brute-force.md
+          - Kuis: memecahkan-caesar/kuis-brute-force.md
+          - Python: memecahkan-caesar/brute-force-python.md
+          - Java: memecahkan-caesar/brute-force-java.md
+      - Analisis Frekuensi:
+          - Apa itu Analisis Frekuensi?: memecahkan-caesar/analisis-frekuensi.md
+          - Menghitung di Python: memecahkan-caesar/frekuensi-python.md
+          - Menghitung di Java: memecahkan-caesar/frekuensi-java.md
+          - Memecahkan di Python: memecahkan-caesar/pecahkan-python.md
+          - Memecahkan di Java: memecahkan-caesar/pecahkan-java.md
+          - Kuis: memecahkan-caesar/kuis-frekuensi.md
+  - Deteksi Bahasa:
+      - deteksi-bahasa/index.md
+      - Mengapa Perlu Deteksi Bahasa?: deteksi-bahasa/pengantar.md
+      - Python:
+          - Memuat Kamus: deteksi-bahasa/python-kamus.md
+          - Klasifikasi Teks: deteksi-bahasa/python-klasifikasi.md
+          - Pemecah Otomatis: deteksi-bahasa/python-pecahkan.md
+      - Java:
+          - Membaca Kamus: deteksi-bahasa/java-kamus.md
+          - Detektor Bahasa: deteksi-bahasa/java-detektor.md
+          - Pemecah Otomatis: deteksi-bahasa/java-pecahkan.md
+      - Machine Learning: deteksi-bahasa/machine-learning.md
+  - Vigenère Cipher:
+      - vigenere-cipher/index.md
+      - Teori:
+          - Apa itu Vigenère Cipher?: vigenere-cipher/apa-itu-vigenere-cipher.md
+          - Enkripsi dan Dekripsi: vigenere-cipher/enkripsi-dan-dekripsi.md
+          - Contoh Perhitungan: vigenere-cipher/contoh.md
+          - Kuis: vigenere-cipher/kuis.md
+      - Implementasi Python:
+          - Enkripsi: vigenere-cipher/python-enkripsi.md
+          - Dekripsi: vigenere-cipher/python-dekripsi.md
+      - Implementasi Java:
+          - Enkripsi: vigenere-cipher/java-enkripsi.md
+          - Dekripsi: vigenere-cipher/java-dekripsi.md
+  - Memecahkan Vigenère:
+      - memecahkan-vigenere/index.md
+      - Metode Kasiski:
+          - Mengapa Perlu Kasiski?: memecahkan-vigenere/pengantar.md
+          - Panjang Kunci: memecahkan-vigenere/panjang-kunci.md
+          - Huruf Kunci: memecahkan-vigenere/huruf-kunci.md
+          - Mempersempit Ruang Kunci: memecahkan-vigenere/ruang-kunci.md
+      - Implementasi Python: memecahkan-vigenere/implementasi-python.md
+      - Implementasi Java: memecahkan-vigenere/implementasi-java.md
+  - One-Time Pad:
+      - one-time-pad/index.md
+      - Teori:
+          - Apa itu One-Time Pad?: one-time-pad/apa-itu-otp.md
+          - Operasi XOR: one-time-pad/xor.md
+          - Contoh Perhitungan: one-time-pad/contoh.md
+          - Kuis: one-time-pad/kuis.md
+      - Keacakan:
+          - Acak dan Acak Semu: one-time-pad/bilangan-acak.md
+          - Kuis: one-time-pad/kuis-keacakan.md
+      - Implementasi Python:
+          - Membuat Kunci: one-time-pad/python-kunci.md
+          - Enkripsi dan Dekripsi: one-time-pad/python-enkripsi.md
+          - Pengujian: one-time-pad/python-pengujian.md
+      - Implementasi Java:
+          - Membuat Kunci: one-time-pad/java-kunci.md
+          - Enkripsi dan Dekripsi: one-time-pad/java-enkripsi.md
+          - Pengujian: one-time-pad/java-pengujian.md
+  - Memecahkan One-Time Pad:
+      - memecahkan-otp/index.md
+      - Teori:
+          - Brute Force Tidak Berguna: memecahkan-otp/brute-force.md
+          - Kerahasiaan Sempurna: memecahkan-otp/shannon.md
+          - Kelemahan dalam Praktik: memecahkan-otp/kelemahan.md
+          - Kuis: memecahkan-otp/kuis.md
+      - Implementasi Python: memecahkan-otp/implementasi-python.md
+      - Implementasi Java: memecahkan-otp/implementasi-java.md
+  - DES:
+      - des/index.md
+      - Teori:
+          - Apa itu DES?: des/apa-itu-des.md
+          - Struktur Feistel: des/feistel.md
+          - Permutasi dan Subkunci: des/subkunci.md
+          - Fungsi Ronde dan S-box: des/fungsi-ronde.md
+          - Dekripsi: des/dekripsi.md
+          - Mode dan Padding: des/mode-padding.md
+          - Kuis: des/kuis.md
+      - Implementasi Python:
+          - Bit dan Subkunci: des/python-subkunci.md
+          - Enkripsi Satu Blok: des/python-blok.md
+          - Mode dan Padding: des/python-mode.md
+      - Implementasi Java:
+          - Kunci dan Cipher: des/java-cipher.md
+          - Enkripsi dan Dekripsi: des/java-enkripsi.md
+          - Mode Operasi: des/java-mode.md
+  - Memecahkan DES:
+      - memecahkan-des/index.md
+      - Teori:
+          - Brute Force: memecahkan-des/brute-force.md
+          - Triple DES: memecahkan-des/triple-des.md
+          - Kriptanalisis Linear: memecahkan-des/linear.md
+          - Kriptanalisis Diferensial: memecahkan-des/diferensial.md
+          - Kuis: memecahkan-des/kuis.md
+      - Implementasi Python: memecahkan-des/implementasi-python.md
+      - Implementasi Java: memecahkan-des/implementasi-java.md
+  - AES:
+      - aes/index.md
+      - Teori:
+          - Apa itu AES?: aes/apa-itu-aes.md
+          - State dan Alur Ronde: aes/state.md
+          - SubBytes: aes/subbytes.md
+          - ShiftRows dan MixColumns: aes/shift-mix.md
+          - Ekspansi Kunci: aes/kunci.md
+          - Dekripsi: aes/dekripsi.md
+          - Kuis: aes/kuis.md
+      - Implementasi Python:
+          - Galois Field dan S-box: aes/python-sbox.md
+          - Enkripsi Satu Blok: aes/python-blok.md
+          - Mode dan Padding: aes/python-mode.md
+      - Implementasi Java:
+          - Enkripsi dan Dekripsi: aes/java-cipher.md
+          - Mode Operasi: aes/java-mode.md
+          - GCM dan Kata Sandi: aes/java-gcm.md
+  - Memecahkan AES:
+      - memecahkan-aes/index.md
+      - Teori:
+          - Brute Force: memecahkan-aes/brute-force.md
+          - Confusion dan Diffusion: memecahkan-aes/confusion-diffusion.md
+          - Di Mana Kelemahannya?: memecahkan-aes/kelemahan.md
+          - Kuis: memecahkan-aes/kuis.md
+      - Implementasi Python: memecahkan-aes/implementasi-python.md
+      - Implementasi Java: memecahkan-aes/implementasi-java.md
+  - Kriptografi Asimetris:
+      - kriptografi-asimetris/index.md
+      - Teori:
+          - Masalah Kriptografi Simetris: kriptografi-asimetris/masalah-simetris.md
+          - Kunci Publik dan Privat: kriptografi-asimetris/kunci-publik.md
+          - Fungsi Pintu Rahasia: kriptografi-asimetris/pintu-rahasia.md
+          - Kuis: kriptografi-asimetris/kuis.md
+      - Implementasi Python: kriptografi-asimetris/implementasi-python.md
+      - Implementasi Java: kriptografi-asimetris/implementasi-java.md
 
 # --- Plugins ----------------------------------------------------------------
 plugins:
